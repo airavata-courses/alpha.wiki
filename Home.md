@@ -13,3 +13,8 @@ A web based dashboard which displays widgets containing information from differe
 1. Widgets are updated in real-time.
 2. User can store his/her preferences for dashboard.
 3. User can get notifications of any updates as per his/her preferences.
+
+## Installation
+
+News Microservice:
+
