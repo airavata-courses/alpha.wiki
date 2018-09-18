@@ -16,7 +16,7 @@ A web based dashboard which displays widgets containing information from differe
 
 ## Installation
 
-###News Microservice:
+### News Microservice:
 
 Requirements:
 
