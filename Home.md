@@ -35,17 +35,28 @@ Steps:
 ```
 
 ### Stocks Microservice
-Requirement : 
+Requirement: 
+
 1. node 
 2. npm
 
+Steps:
 ```
-1.Check if node is installed-
-node -v
-
-2.MAC: brew install node
-Linux: apt install nodejs
-
-3.cd stock-ms
-4.node server.js
+1.cd stock-ms
+2.node server.js
 ```
+
+### Start Web Application
+After starting all the three Microservice servers, follow below steps.
+Requirement:
+
+1. React
+2. Node
+3. npm
+
+Steps:
+```
+1. cd react-ui/react-ui
+2. npm install --save react-scripts 
+3. npm start
+
