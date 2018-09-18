@@ -18,3 +18,18 @@ A web based dashboard which displays widgets containing information from differe
 
 News Microservice:
 
+Requirements:
+
+1. python
+2. pip
+
+Steps:
+
+1. pip install virtualenv
+2. python -m virtualenv flask_env
+3. pip install -r requirements.txt
+4. Set environment variable NEWS_API_KEY with newsapi.org API key. 
+   * EXPORT NEWS_API_KEY="<<API_KEY>>"
+5. source flask_env/bin/activate
+6. python app.py
+
