@@ -35,7 +35,9 @@ Steps:
 ```
 
 ### Stocks Microservice
-Requirement : node & npm
+Requirement : 
+1. node 
+2. npm
 
 ```
 1.Check if node is installed-
