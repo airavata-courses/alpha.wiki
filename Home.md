@@ -22,6 +22,7 @@ For Mac users, one click deployment can be done using Ansible. Ansible will star
 1. pip install ansible
 2. download the `ansible-mac.yml` file from the CI/CD branch.
 3. run the command "ansible-playbook ansible-mac.yml"
+```
 
 For other platforms(or if Ansible doesn't work on Mac), please follow the below steps:
 
@@ -66,10 +67,11 @@ Steps:
 ```
 1. cd alpha/microservice-weather
 2. mvn clean package
-3. java -jar target/microservice-weather-*.jar
+3. Set environment variable WEATHER_API_KEY with openweathermap.org API key. 
+   * EXPORT WEATHER_API_KEY="<<API_KEY>>"
+4. java -jar target/microservice-weather-*.jar
 
 ```
-
 
 ### Start Web Application
 After starting all the three Microservice servers, follow below steps.
@@ -84,4 +86,5 @@ Steps:
 1. cd react-ui/react-ui
 2. npm install --save react-scripts 
 3. npm start
+```
 
