@@ -16,6 +16,15 @@ A web based dashboard which displays widgets containing information from differe
 
 ## Installation
 
+For Mac users, one click deployment can be done using Ansible. Ansible will start all the micro services, and open the homepage of the application automatically. 
+
+```
+1. pip install ansible
+2. download the `ansible-mac.yml` file from the CI/CD branch.
+3. run the command "ansible-playbook ansible-mac.yml"
+
+For other platforms(or if Ansible doesn't work on Mac), please follow the below steps:
+
 ### News Microservice:
 
 Requirements:
@@ -45,6 +54,22 @@ Steps:
 1.cd stock-ms
 2.node server.js
 ```
+
+
+### Weather Microservice
+Requirement: 
+
+1. java 
+2. maven
+
+Steps:
+```
+1. cd alpha/microservice-weather
+2. mvn clean package
+3. java -jar target/microservice-weather-*.jar
+
+```
+
 
 ### Start Web Application
 After starting all the three Microservice servers, follow below steps.
