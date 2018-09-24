@@ -8,9 +8,16 @@ A web based dashboard which displays widgets containing information from differe
 
 ![](https://github.com/airavata-courses/alpha/blob/master/napkin_diagram.png)
 
+## Architecture 
+
+![](https://github.com/airavata-courses/alpha/blob/master/architecture.png)
+
 ## Functionalities
 
-1. Widgets are updated in real-time.
+1. Stock widget is updated in real-time. News and Weather widgets are updated periodically every 5 minutes.
+
+_To-Do_
+
 2. User can store his/her preferences for dashboard.
 3. User can get notifications of any updates as per his/her preferences.
 
