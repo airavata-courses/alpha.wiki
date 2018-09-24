@@ -57,7 +57,7 @@ Steps:
 2. python -m virtualenv flask_env
 3. pip install -r requirements.txt
 4. Set environment variable NEWS_API_KEY with newsapi.org API key. 
-   * EXPORT NEWS_API_KEY="<<API_KEY>>"
+   export NEWS_API_KEY="<<API_KEY>>"
 5. source flask_env/bin/activate
 6. python app.py
 ```
@@ -97,7 +97,7 @@ Steps:
 1. cd alpha/microservice-weather
 2. mvn clean package
 3. Set environment variable WEATHER_API_KEY with openweathermap.org API key. 
-   * EXPORT WEATHER_API_KEY="<<API_KEY>>"
+   export WEATHER_API_KEY="<<API_KEY>>"
 4. java -jar target/microservice-weather-*.jar
 
 ```
