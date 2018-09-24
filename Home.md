@@ -30,8 +30,13 @@ For other platforms(or if Ansible doesn't work on Mac), please follow the below 
 
 Requirements:
 
-1. python
-2. pip
+1. Python: 2.7-3.6
+2. pip:
+   * Installing pip 
+     * MacOS: `brew install pip`
+     * Debain Linux: `sudo apt-get install python-pip` / `sudo apt-get install python3-pip` (Python3.x)
+     * RHEL Linux: `sudo yum install python-pip python-wheel` / `sudo yum install python3 python3-wheel` (Python3.x)
+ 
 
 Steps:
 ```
@@ -47,8 +52,13 @@ Steps:
 ### Stocks Microservice
 Requirement: 
 
-1. node 
+1. node
 2. npm
+  
+  * Both can be installed by installing node:
+     * MacOS: `brew install npm`
+     * Debian Linux: `sudo apt-get install nodejs` 
+     * RHEL Linux: `sudo yum -y install nodejs`
 
 Steps:
 ```
@@ -61,7 +71,13 @@ Steps:
 Requirement: 
 
 1. java 
+  * MacOS: `brew cask install java`
+  * Debian Linux: `sudo apt install default-jdk`
+  * RHEL: `sudo yum install java-1.8.0-openjdk-devel`
 2. maven
+   * MacOS: `brew install maven`
+   * Debian Linux: `sudo apt-get install maven`
+   * RHEL: Follow this[link](https://www.rosehosting.com/blog/install-apache-maven-3-5-on-centos-7/)
 
 Steps:
 ```
