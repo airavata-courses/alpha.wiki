@@ -77,7 +77,7 @@ Requirement:
 2. maven
    * MacOS: `brew install maven`
    * Debian Linux: `sudo apt-get install maven`
-   * RHEL: Follow this[link](https://www.rosehosting.com/blog/install-apache-maven-3-5-on-centos-7/)
+   * RHEL: Follow this [link](https://www.rosehosting.com/blog/install-apache-maven-3-5-on-centos-7/)
 
 Steps:
 ```
