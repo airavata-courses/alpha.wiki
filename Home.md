@@ -23,7 +23,7 @@ _To-Do_
 
 ## Installation
 
-For Mac users, one click deployment can be done using Ansible. Ansible will start all the micro services, and open the homepage of the application automatically. 
+For Mac users, one click deployment can be done using Ansible. Ansible will start all the micro services, and open the homepage of the application automatically. Make sure Python3.x (and thus pip) is installed by running python3 on terminal checking the version. If it is not installed, then it can be installed using `brew install python3`.
 
 ```
 1. pip install ansible
