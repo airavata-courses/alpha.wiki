@@ -94,6 +94,7 @@ After starting all the three Microservice servers, follow below steps.
 Requirement:
 
 1. React
+   * Install for Mac/Debian Linux/RHEL : `npm install -g create-react-app`
 2. Node
 3. npm
 
