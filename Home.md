@@ -35,6 +35,8 @@ For Mac users, one click deployment can be done using Ansible. Ansible will star
 5. run the command "ansible-playbook ansible-mac.yml"
 ```
 
+After running Ansible all the servers will be running on their respective ports. To free the ports once done, run `ps aux | grep 'ansible'` and kill the processes using `kill -9 <pid>`.
+
 For other platforms(or if Ansible doesn't work on Mac), please follow the below steps:
 
 ### News Microservice:
