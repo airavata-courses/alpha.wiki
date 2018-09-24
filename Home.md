@@ -43,7 +43,7 @@ For other platforms(or if Ansible doesn't work on Mac), please follow the below 
 
 Requirements:
 
-1. Python: 2.7-3.6
+1. Python: 3.x
 2. pip:
    * Installing pip 
      * MacOS: `brew install pip`
