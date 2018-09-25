@@ -54,11 +54,11 @@ Requirements:
 Steps:
 ```
 1. pip install virtualenv
-2. python -m virtualenv flask_env
-3. pip install -r requirements.txt
-4. Set environment variable NEWS_API_KEY with newsapi.org API key. 
+2. pip install -r requirements.txt
+3. Set environment variable NEWS_API_KEY with newsapi.org API key. 
    export NEWS_API_KEY="<<API_KEY>>"
-5. source flask_env/bin/activate
+4. source flask_env/bin/activate
+5. python -m virtualenv flask_env
 6. python app.py
 ```
 
