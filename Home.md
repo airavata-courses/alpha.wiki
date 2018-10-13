@@ -114,7 +114,8 @@ Requirement:
 Steps:
 ```
 1. cd react-ui/react-ui
-2. npm install --save react-scripts 
-3. npm start
+2. npm install
+3. npm install --save react-scripts 
+4. npm start
 ```
 
