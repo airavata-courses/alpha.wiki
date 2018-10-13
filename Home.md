@@ -95,9 +95,9 @@ Requirement:
 
 Steps:
 ```
-1. mvn clean package
-2. Set environment variable WEATHER_API_KEY with openweathermap.org API key. 
+1. Set environment variable WEATHER_API_KEY with openweathermap.org API key. 
    export WEATHER_API_KEY="<<API_KEY>>"
+2. mvn clean package
 3. java -jar target/microservice-weather-*.jar
 
 ```
