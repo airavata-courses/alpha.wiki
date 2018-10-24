@@ -59,7 +59,6 @@ Steps:
 4. pip install -r requirements.txt
 5. Set environment variable NEWS_API_KEY with newsapi.org API key. 
    export NEWS_API_KEY="<<API_KEY>>"
-
 6. python app.py
 ```
 
@@ -101,6 +100,34 @@ Steps:
 3. java -jar target/microservice-weather-*.jar
 
 ```
+
+### Notification Microservice
+
+Requirements:
+
+1. Python: 3.x
+2. pip:
+   * Installing pip 
+     * MacOS: `brew install pip`
+     * Debain Linux: `sudo apt-get install python-pip` / `sudo apt-get install python3-pip` (Python3.x)
+     * RHEL Linux: `sudo yum install python-pip python-wheel` / `sudo yum install python3 python3-wheel` (Python3.x)
+ 
+
+Steps:
+```
+1. pip install virtualenv
+2. python -m virtualenv kafka_env
+3. source kafka_env/bin/activate
+4. pip install -r requirements.txt
+5. Set the details in the config.json.example file and rename it to config.json
+6. Get Kafka: wget https://www-us.apache.org/dist/kafka/2.0.0/kafka_2.11-2.0.0.tgz 
+7. Unzip the tar file 
+8. Start Zookeeper: bin/zookeeper-server-start.sh config/zookeeper.properties
+9. Start Broker: bin/kafka-server-start.sh config/server.properties
+6. python app.py
+```
+
+
 
 ### Start Web Application
 After starting all the three Microservice servers, follow below steps.
