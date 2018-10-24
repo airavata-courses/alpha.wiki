@@ -144,9 +144,9 @@ Steps:
 ```
 1. Get Kafka: wget https://www-us.apache.org/dist/kafka/2.0.0/kafka_2.11-2.0.0.tgz 
 2. Unzip the tar file and cd to it
-3. **Start Zookeeper**: bin/zookeeper-server-start.sh config/zookeeper.properties
-4. **Start Broker**: bin/kafka-server-start.sh config/server.properties
-5. **Create topic**: bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic topic_news --config retention.ms=6000 
+3. Start Zookeeper: bin/zookeeper-server-start.sh config/zookeeper.properties
+4. Start Broker: bin/kafka-server-start.sh config/server.properties
+5. Create topic: bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic topic_news --config retention.ms=6000 
 6. pip install virtualenv
 7. python -m virtualenv kafka_env
 8. source kafka_env/bin/activate
