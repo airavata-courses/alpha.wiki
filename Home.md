@@ -10,7 +10,7 @@ A web based dashboard which displays widgets containing information from differe
 
 ## Architecture 
 
-![](https://github.com/airavata-courses/alpha/blob/master/architecture.png)
+![](https://github.com/airavata-courses/alpha/blob/master/Architecture.png)
 
 ## Functionalities
 
