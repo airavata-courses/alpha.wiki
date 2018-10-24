@@ -115,16 +115,22 @@ Requirements:
 
 Steps:
 ```
-1. pip install virtualenv
-2. python -m virtualenv kafka_env
-3. source kafka_env/bin/activate
-4. pip install -r requirements.txt
-5. Set the details in the config.json.example file and rename it to config.json
-6. Get Kafka: wget https://www-us.apache.org/dist/kafka/2.0.0/kafka_2.11-2.0.0.tgz 
-7. Unzip the tar file 
-8. Start Zookeeper: bin/zookeeper-server-start.sh config/zookeeper.properties
-9. Start Broker: bin/kafka-server-start.sh config/server.properties
-6. python app.py
+1. Get Kafka: wget https://www-us.apache.org/dist/kafka/2.0.0/kafka_2.11-2.0.0.tgz 
+2. Unzip the tar file and cd to it
+3. **Start Zookeeper**: bin/zookeeper-server-start.sh config/zookeeper.properties
+4. **Start Broker**: bin/kafka-server-start.sh config/server.properties
+5. **Create topic**: bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic topic_news --config retention.ms=6000 
+6. pip install virtualenv
+7. python -m virtualenv kafka_env
+8. source kafka_env/bin/activate
+9. pip install -r requirements.txt
+10. Set the details in the config.json.example file and rename it to config.json. Topic name should be the same as specified in step 5.
+11. Start the producer: python producer.py
+12. Start the producer: python consumer.py
+
+PS: This starts everything on one server. Consumer and Producer can be ran on different servers without installing Kafka. Only the Python setup part would be required. 
+Similarly, Kafka Zookeeper and broker can be started on different servers without following the Python installation steps.
+
 ```
 
 
