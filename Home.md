@@ -15,11 +15,12 @@ A web based dashboard which displays widgets containing information from differe
 ## Functionalities
 
 1. Stock widget is updated in real-time. News and Weather widgets are updated periodically every 5 minutes.
-
-_To-Do_
-
 2. User can store his/her preferences for dashboard.
 3. User can get notifications of any updates as per his/her preferences.
+
+## Live Demo
+To try out the application online, please go [here](http://149.165.157.99:3000/)  
+To access the jenkins server and checking the build pipelines, please go [here](http://149.165.157.99:8080/). You will require credentials to access the jenkins server. Please contact any of us to receive the credentials. Our contact details are given at the end of this page.
 
 ## Installation
 
@@ -178,4 +179,10 @@ Steps:
 3. npm install --save react-scripts 
 4. npm start
 ```
+## Contacts
+Contact any of us if you need any help.  
+Aishwarya Dhage - adhage@iu.edu  
+Hardik Rakholiya - hrakholi@iu.edu  
+Siddharth Pathak - sidpath@iu.edu  
 
+[contacts](## Contacts)
