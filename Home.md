@@ -184,5 +184,3 @@ Contact any of us if you need any help.
 Aishwarya Dhage - adhage@iu.edu  
 Hardik Rakholiya - hrakholi@iu.edu  
 Siddharth Pathak - sidpath@iu.edu  
-
-[contacts](## Contacts)
