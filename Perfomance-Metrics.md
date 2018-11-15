@@ -30,7 +30,7 @@ We plan to have replicas of our app server connected to the load balancer instea
 |:--:| 
 |Weather|
 
-Throughput: 
+### Throughput: 
 
 We calculated the throughput of the load balancer using JMeter. The average throughput over 5000 samples was 16 requests per second. 
 
