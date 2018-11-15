@@ -18,7 +18,9 @@ Currently we tested load balancing for three miscroservices - news, stocks, and 
 We have a load balancer which connects with zookeeper and keeps the endpoints of each of the instances in memory and keeps checking for updates from zookeeper. Load balancer distributes load almost evenly. 
 We plan to have replicas of our app server connected to the load balancer instead. And once the load balancer connects responds responds with an app server endpoint, the JavaScript running on client's machine will connect to zookeeper for service discovery. In this scenario, the load balancing of app server will be managed by the load balancer, and load balancing between the microservice's multiple instances will be managed by zookeeper.
 
-![News Loadbalancing](https://github.com/airavata-courses/alpha/blob/documentation/news.png)
+| ![](https://github.com/airavata-courses/alpha/blob/documentation/news.png) | 
+|:--:| 
+| *News* |
 
 ![Stock Loadbalancing](https://github.com/airavata-courses/alpha/blob/documentation/stock.png)
 
