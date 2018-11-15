@@ -20,11 +20,15 @@ We plan to have replicas of our app server connected to the load balancer instea
 
 | ![](https://github.com/airavata-courses/alpha/blob/documentation/news.png) | 
 |:--:| 
-| *News* |
+|News|
 
-![Stock Loadbalancing](https://github.com/airavata-courses/alpha/blob/documentation/stock.png)
+| ![](https://github.com/airavata-courses/alpha/blob/documentation/stock.png) | 
+|:--:| 
+|Stock|
 
-![Weather Loadbalancing](https://github.com/airavata-courses/alpha/blob/documentation/weather.png)
+| ![](https://github.com/airavata-courses/alpha/blob/documentation/weather.png) | 
+|:--:| 
+|Weather|
 
 Throughput: 
 
