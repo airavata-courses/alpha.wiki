@@ -7,7 +7,7 @@ Other microservices can also have multiple replicas for high availability, and t
 
 For managing multiple replicas, and routing traffic a load balancer is needed. The load balancer will balance load between the application server replicas. Load balancing between the microservices will be managed by zookeeper. But adding a load balancer makes the load balancer itself a single point of failure. In such scenario multiple load balancers should be connected as clusters with each one capable of failure detection.
 
-Load Balancing: 
+### Load Balancing: 
 
 Our all microservices apart from the Database are stateless, thus not requiring to maintain a session. One of the replicas of microservice can take place of a failed/crashed microservice instance instantly. In case of database, all the microservices should connect to database which has consistent data. 
 Currently we tested load balancing for three miscroservices - news, stocks, and weather. News and Stocks each have three instances, while weather has two. 
