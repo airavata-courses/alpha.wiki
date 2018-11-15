@@ -32,9 +32,13 @@ We plan to have replicas of our app server connected to the load balancer instea
 
 Throughput: 
 
-We calculated the throughput of the load balancer using JMeter. The average throughput over 5000 samples was 25.5 requests per second. 
+We calculated the throughput of the load balancer using JMeter. The average throughput over 5000 samples was 16 requests per second. 
 
-![](https://github.com/airavata-courses/alpha/blob/documentation/JMeter.png)
+| ![](https://github.com/airavata-courses/alpha/blob/documentation/JMeter_throughput.png) | 
+|:--:| 
+|JMeter Stats|
+
+
 
 
 
