@@ -11,17 +11,18 @@ Load Balancing:
 
 Our all microservices apart from the Database are stateless, thus not requiring to maintain a session. One of the replicas of microservice can take place of a failed/crashed microservice instance instantly. In case of database, all the microservices should connect to database which has consistent data. 
 Currently we tested load balancing for three miscroservices - news, stocks, and weather. News and Stocks each have three instances, while weather has two. 
-![](https://github.com/airavata-courses/alpha/blob/documentation/load_balancing.png)
+
+![Multiple instances](https://github.com/airavata-courses/alpha/blob/documentation/load_balancing.png)
 
 
 We have a load balancer which connects with zookeeper and keeps the endpoints of each of the instances in memory and keeps checking for updates from zookeeper. Load balancer distributes load almost evenly. 
 We plan to have replicas of our app server connected to the load balancer instead. And once the load balancer connects responds responds with an app server endpoint, the JavaScript running on client's machine will connect to zookeeper for service discovery. In this scenario, the load balancing of app server will be managed by the load balancer, and load balancing between the microservice's multiple instances will be managed by zookeeper.
 
-![](https://github.com/airavata-courses/alpha/blob/documentation/news.png)
+![News Loadbalancing](https://github.com/airavata-courses/alpha/blob/documentation/news.png)
 
-![](https://github.com/airavata-courses/alpha/blob/documentation/stock.png)
+![Stock Loadbalancing](https://github.com/airavata-courses/alpha/blob/documentation/stock.png)
 
-![](https://github.com/airavata-courses/alpha/blob/documentation/weather.png)
+![Weather Loadbalancing](https://github.com/airavata-courses/alpha/blob/documentation/weather.png)
 
 Throughput: 
 
