@@ -15,9 +15,9 @@
 # System Evolution
 
 # Steps to Deploy System -
-Whole System:
+## Whole System:
 
-Individual Microservice:
+## Individual Microservice:
 ### UI
 ### Database Microservice
 ### News Microservice
