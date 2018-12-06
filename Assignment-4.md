@@ -3,14 +3,14 @@
 # System Architecture - 
 
 # System Implementation - 
-1.### UI
-2.### Database Microservice
-3.### News Microservice
-4.### Weather Microservice
-5.### Stocks Microservice
-6.### Kafka Microservice
-7.### Load Balancing
-8.### Kubernetes and Containerization
+### UI
+### Database Microservice
+### News Microservice
+### Weather Microservice
+### Stocks Microservice
+### Kafka Microservice
+### Load Balancing
+### Kubernetes and Containerization
 
 # System Evolution
 
@@ -18,9 +18,9 @@
 Whole System:
 
 Individual Microservice:
-1.### UI
-2.### Database Microservice
-3.### News Microservice
-4.### Weather Microservice
-5.### Stocks Microservice
-6.### Kafka Microservice
+### UI
+### Database Microservice
+### News Microservice
+### Weather Microservice
+### Stocks Microservice
+### Kafka Microservice
