@@ -7,10 +7,19 @@ User has to select preferences while signing up. User can select company for Sto
 
 # System Architecture - 
 
+![](https://github.com/airavata-courses/alpha/blob/master/Architecture.png)
+
 # System Implementation Decisions- 
 ### UI
 ### Database Microservice
+
 ### News Microservice
+News Mircoservice is based on Python 3 and Flask framework. It fetches data from newsapi.org API for the country provided in the query parameter. The API key required for accessing newsapi.org is stored as environment variable.
+
+News microservice also uses Redis as in-memory NoSQL for caching to provide faster response, and circumvent the need to send request to third party newsapi.org. To always provide latest news, the cache expires every 15 minutes. News is stored in cache per country basis. 
+ 
+For service discovery, and registration python uses the multiprocessing module. It creates a thread, and sends heartbeat to the zookeeper server every 15 seconds. 
+
 ### Weather Microservice
 ### Stocks Microservice
 ### Kafka Microservice
