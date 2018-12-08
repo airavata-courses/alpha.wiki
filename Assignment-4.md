@@ -41,18 +41,17 @@ We also added asynchronous messaging for e-mail notifications using Kafka. Kafka
 We shifted from Travis to Jenkins for CI, as we added CD using Jenkins. Jenkins master slave and build pipeline was used for CI/CD each of the module on different jetstream VM instances.
 For service discovery, and load balancing we added zookeeper. Every microservice registers itself to zookeeper, and each microservice sends out service discovery request to the zookeeper. It then responds back with the appropriate microservice end point for consumption.
 ### Stage 3:
-We evaluated how our system behaves to large number of requests, to find which part of the system is the bottle neck, and overall understand the system. Overall the system handled the load well, but because we requested data from the third party services the throughput was less. Also, because of large number of requests being sent to them, we reached our limit of number of requests allowed per minute. To tackle this problem, we built a solution using redis. We added redis to the Python microservice for caching of data, and bypass the need to send data to third party server. Thus, aving the extra overhead of sending a request, which resulted in better throughput. 
+We evaluated how our system behaves to large number of requests, to find which part of the system is the bottle neck, and overall understand the system. Overall the system handled the load well, but because we requested data from the third party services the throughput was less. Also, because of large number of requests being sent to them, we reached our limit of number of requests allowed per minute. To tackle this problem, we built a solution using redis. We added redis to the Python microservice for caching of data, and bypass the need to send data to third party server. Thus, saving the extra overhead of sending a request, which resulted in better throughput. 
 To check for load balancing we built a load balancer which cached the zookeeper data registry by connecting to it directly using the native client. We had three replicas of each microservice on each VM, and each of them registered themselves to the zookeeper. We sent huge number of requests to this load balancer, who then forwarded them to the respective services. It selected services from the available services in a round robin fashion. The load was distributed almost evenly. The load balancer cache also maintained the live state of the alive services as it was connected directly to the zookeeper, and updates itself instantly if one of the replicas stops working/ stops sending heartbeat.
+For making the system fault tolerant, the request sent out from the react UI were contained among themselves. i.e if one the request to get widget data failed, then it won't take the whole system down, but instead only that widget won't show the data. 
+But our system bottle neck was the database and the database access microservice. As every microservice accessed it for some data, and creating its replicas was difficult because of it being stateful. 
+Performance metrics can be found [here](https://github.com/airavata-courses/alpha/wiki/Perfomance-Metrics)
 
 ### Stage 4
 
+For easier deployment, we added Docker support to each of the microservice. All the microservice were containerized using Docker.
+
+Kubernetess was used for orchestration
+
 # Steps to Deploy System -
 ## Whole System:
-
-## Individual Microservice:
-### UI
-### Database Microservice
-### News Microservice
-### Weather Microservice
-### Stocks Microservice
-### Kafka Microservice
