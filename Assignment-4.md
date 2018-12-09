@@ -4,16 +4,19 @@ Users want different types of live information, from different data sources. And
 
 A user has to select preferences while signing up. A user can select a company for Stocks, a city for weather, and country for news. Optionally, user can select if he/she wants to be notified of the latest news via e-mail. A notification e-mail is sent every 30 minutes. 
 
-# System Architecture - 
+# System Architecture  
 
 ![](https://github.com/airavata-courses/alpha/blob/master/Architecture.png)
 
-# System Implementation Decisions- 
+# System Implementation Decisions-
 ### UI
 We have used react js for front-end of our system.
 Signup Page takes parameters such as a username, password and preferences such as city name, country name, company name and if user wants alert notifications to be sent via email.
+
 The login page takes username and password and fetches user preferences by the user during signup by hitting Database Microservice endpoint. 
+
 It then loads three different components, each fetching data from News Microservice, Weather Microservice and Stocks Microservice every 30 minutes based on the user-preferences. User can also logout after clicking on Logout button which lands on Login Page.
+
 If any of the microservices are down, a message will be displayed that data could not be fetched.
 We have used the redux and persistent store for maintaining states.
  
