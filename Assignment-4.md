@@ -40,6 +40,12 @@ Kafka is used for user notifications via e-mail. If user has selected to be noti
 
 Kafka consumer reads each message one by one from the topic, parses the news and e-mail data and sends the e-mail notification. 
 
+### Load Balancing
+When we were using Zookeeper Below were the results-
+We calculated the throughput of the load balancer using JMeter. The average throughput over 5000 samples was 16 requests per second.
+Zookeeper
+
+
 # System Evolution
 
 ### Stage 1:
