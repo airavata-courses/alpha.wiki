@@ -40,9 +40,6 @@ Kafka is used for user notifications via e-mail. If user has selected to be noti
 
 Kafka consumer reads each message one by one from the topic, parses the news and e-mail data and sends the e-mail notification. 
 
-### Load Balancing
-### Kubernetes and Containerization
-
 # System Evolution
 
 ### Stage 1:
