@@ -76,6 +76,10 @@ Performance metrics can be found [here.](https://github.com/airavata-courses/alp
 For easier deployment, we added Docker support to each of the microservice. All the microservice were containerized using Docker. Docker enabled us for easier deployment and to support Kubernetes.
 
 Kubernetes was used for orchestration of containers. We designed a Kubernetes cluster with one Master and three workers using kubeadmn. Each microservice with three replicas was deployed on the server. Each of them was registered among the cluster and also exposed to the outside network using Nodeport Services. Because of Kubernetes we didn't need zookeeper for service discovery, and registration.
+
+We also deployed our front-end inside Kubernetes, allowing us to load balance it, which we were not able to accomplish using zookeeper. 
+
+Kubernetes also enabled us to scale up easily with help of replicas of micro-services.
  
 # Steps to Deploy System -
 To deploy individual microservices you can use Jenkins.
