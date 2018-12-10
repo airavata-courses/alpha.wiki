@@ -43,8 +43,10 @@ Kafka consumer reads each message one by one from the topic, parses the news and
 ### Load Balancing
 When we were using Zookeeper Below were the results-
 We calculated the throughput of the load balancer using JMeter. The average throughput over 5000 samples was 16 requests per second.
-Zookeeper
-
+Zookeeper Results: 
+![](https://github.com/airavata-courses/alpha/blob/documentation/JMeter_throughput.png)
+Kubernetes Results:
+![](https://github.com/airavata-courses/alpha/blob/documentation/JMeter_Kubernetes.png)
 
 # System Evolution
 
