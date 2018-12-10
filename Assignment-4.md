@@ -8,7 +8,7 @@ A user has to select preferences while signing up. A user can select a company f
 
 ![](https://github.com/airavata-courses/alpha/blob/master/Kubernetes_Architecture.png)
 
-# System Implementation Decisions-
+# System Implementation Decisions
 ### UI
 We have used react js for front-end of our system.
 Signup Page takes parameters such as a username, password and preferences such as city name, country name, company name and if user wants alert notifications to be sent via email.
