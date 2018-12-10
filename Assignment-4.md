@@ -76,4 +76,8 @@ For easier deployment, we added Docker support to each of the microservice. All 
 Kubernetess was used for orchestration.
 
 # Steps to Deploy System -
-## Whole System:
+To deploy individual microservices you can use Jenkins.
+URL for jenkins is - http://149.165.157.99:8080
+Go to individual jenkins pipeline and test each microservice by trying to build it.
+
+Our system is running on  url - http://149.165.157.60:30005
