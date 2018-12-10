@@ -21,6 +21,7 @@ If any of the microservices are down, a message will be displayed that data coul
 We have used the redux and persistent store for maintaining states.
  
 ### Database Microservice
+Database microservice is a REST service which uses Java 8, Spring Boot and Postgres database. Essentially it is meant for providing entpoints to UI for login and signup. Signup details are stored in the database via a stored procedure and login credentials are validated via a query to the database to authenticate the user.
 
 ### News Microservice
 News Microservice is based on Python 3 and Flask framework. It fetches data from newsapi.org API for the country provided in the query parameter. The API key required for accessing newsapi.org is stored as an environment variable.
