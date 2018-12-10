@@ -63,7 +63,7 @@ Performance metrics can be found [here](https://github.com/airavata-courses/alph
 
 For easier deployment, we added Docker support to each of the microservice. All the microservice were containerized using Docker.
 
-Kubernetess was used for orchestration
+Kubernetess was used for orchestration.
 
 # Steps to Deploy System -
 ## Whole System:
