@@ -74,12 +74,6 @@ Performance metrics can be found [here](https://github.com/airavata-courses/alph
 For easier deployment, we added Docker support to each of the microservice. All the microservice were containerized using Docker.
 
 Kubernetess was used for orchestration.
-To view Kubernetes Dashboard, follow below steps : 
-1. Install vnc client on your machine.
-2. Add address : 149.165.157.60:1
-3. Password : ubuntu
-4. Use url on webbrowser : https://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/
-5. It should automatically take token after selecting token to signin.
  
 # Steps to Deploy System -
 To deploy individual microservices you can use Jenkins.
@@ -94,3 +88,10 @@ Build Steps:
 4. Lastly, we run the microservice itself which will be Kubernetes cluster.
 
 Our system is running on URL - http://149.165.157.60:30005
+
+To view Kubernetes Dashboard, follow below steps : 
+1. Install vnc client on your machine.
+2. Add address : 149.165.157.60:1
+3. Password : ubuntu
+4. Use url on webbrowser : https://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/
+5. It should automatically take token after selecting token to signin.
