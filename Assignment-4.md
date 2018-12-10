@@ -30,6 +30,8 @@ News microservice also uses Redis as in-memory NoSQL for caching to provide fast
  
 For service discovery, and registration python uses the multiprocessing module. It creates a thread and sends heartbeat to the zookeeper server every 15 seconds. Multiprocessing module is used so that if the parent process dies or errors out, it kills the child too. Killing the child process is important, else the service will still be registered to zookeeper. 
 
+Once we integrated Kubernetes, we didn't require service registration and discovery of Zookeeper. Kubernetes itself uses its own internal DNS known as CoreDNS which routes the requests of pods between the cluster.
+
 ### Weather Microservice
 Weather Microservice is a REST service and uses Java 8 and Spring Boot . Essentially it is a microservice which populates weather widget on UI. It caches data fetched from 3rd party API and updates the cache periodically. This cache is then used to service UI over /data REST endpoint. Currently it supports fetching data for 5 cities one of which is Bloomington, IN.
 
@@ -53,8 +55,6 @@ Kubernetes Results:
 For Kuberneters, the average throughput over 5000 samples was 83 requests per second with two threads.
 ![](https://github.com/airavata-courses/alpha/blob/documentation/JMeter_Kubernetes.png)
 
-The results clearly show the benefits of using Kubernetes over Zookeeper.
-
 # System Evolution
 
 ### Stage 1:
@@ -69,13 +69,13 @@ We evaluated how our system behaves to a large number of requests, to find which
 To check for load balancing we built a load balancer which cached the zookeeper data registry by connecting to it directly using the native client. We had three replicas of each microservice on each VM, and each of them registered themselves to the zookeeper. We sent a huge number of requests to this load balancer, who then forwarded them to the respective services. It selected services from the available services in a round robin fashion. The load was distributed almost evenly. The load balancer cache also maintained the live state of the alive services as it was connected directly to the zookeeper, and updates itself instantly if one of the replicas stops working/ stops sending a heartbeat.
 For making the system fault tolerant, the request sent out from the react UI were contained among themselves. i.e if one the request to get widget data failed, then it won't take the whole system down, but instead only that widget won't show the data. 
 But our system bottleneck was the database and the database access microservice. As every microservice accessed it for some data and creating its replicas was difficult because of it being stateful. 
-Performance metrics can be found [here](https://github.com/airavata-courses/alpha/wiki/Perfomance-Metrics)
+Performance metrics can be found [here.](https://github.com/airavata-courses/alpha/wiki/Perfomance-Metrics)
 
 ### Stage 4
 
-For easier deployment, we added Docker support to each of the microservice. All the microservice were containerized using Docker.
+For easier deployment, we added Docker support to each of the microservice. All the microservice were containerized using Docker. Docker enabled us for easier deployment and to support Kubernetes.
 
-Kubernetess was used for orchestration.
+Kubernetes was used for orchestration of containers. We designed a Kubernetes cluster with one Master and three workers using kubeadmn. Each microservice with three replicas was deployed on the server. Each of them was registered among the cluster and also exposed to the outside network using Nodeport Services. Because of Kubernetes we didn't need zookeeper for service discovery, and registration.
  
 # Steps to Deploy System -
 To deploy individual microservices you can use Jenkins.
@@ -95,5 +95,5 @@ To view Kubernetes Dashboard, follow below steps :
 1. Install vnc client on your machine.
 2. Add address : 149.165.157.60:1
 3. Password : ubuntu
-4. Use url on webbrowser : https://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/
-5. It should automatically take token after selecting token to signin.
+4. Use url on web browser : https://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/
+5. It should automatically take token after selecting token to sign-in.
