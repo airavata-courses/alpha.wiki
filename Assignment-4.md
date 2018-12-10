@@ -6,7 +6,7 @@ A user has to select preferences while signing up. A user can select a company f
 
 # System Architecture  
 
-![](https://github.com/airavata-courses/alpha/blob/master/Architecture.png)
+![](https://github.com/airavata-courses/alpha/blob/master/Kubernetes_Architecture.png)
 
 # System Implementation Decisions-
 ### UI
