@@ -58,7 +58,8 @@ For Kuberneters, the average throughput over 5000 samples was 83 requests per se
 # System Evolution
 
 ### Stage 1:
-Initially, our system had three microservices for each of the widgets, and one application react front end. Application displayed data using default preferences set for each widget. CI was done using Travis. 
+Initially, our system had three microservices for each of the widgets, and one application react front end. Application displayed data using default preferences set for each widget. CI was done using Travis.
+We developed a microservices based architecture for decoupling of components which allowed us to do independent development amongst the team. Each of the microservice widget can be used independently irrespective of the front end. E.G it can be used to display data on mobile devices. 
 ### Stage 2:
 To support storing user preferences, we added user login and sign up. To store the preferences we used postgresql database. To access the database from different microservice, and front end we developed a database microservice using java. Every other microservice connects to this microservice to access the database. 
 We also added asynchronous messaging for e-mail notifications using Kafka. Kafka producer and consumer both are developed in Python. Producer connects to the database service, to get user list and consumer consumes them to send e-mails. 
